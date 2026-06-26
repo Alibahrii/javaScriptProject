@@ -1,0 +1,12 @@
+@media (min-width: 250px) and (max-width: 450px) {
+  ul {
+    display: flex;
+    flex-direction: column;
+  }
+  header {
+    height: 100px !important;
+  }
+  li {
+    padding-top: 10px;
+  }
+}
